@@ -1,0 +1,40 @@
+.main{
+    display: flex;
+    height: 100vh;
+}
+.leftPane{
+    width: 50vw;
+    height: 100vh;
+    background-color: rgb(47, 47, 47);
+}
+.rightPane{
+    width: 50vw;
+    height: 100vh;
+    background-color: rgb(33, 33, 33);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .main {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+    }
+    .leftPane, .rightPane {
+        width: 100vw;
+        min-width: 0;
+        height: auto;
+        min-height: unset;
+        border-radius: 0;
+        margin: 0;
+        padding: 0 0 24px 0;
+    }
+    .rightPane {
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding-top: 0;
+    }
+}
+}

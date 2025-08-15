@@ -1,0 +1,122 @@
+.button-50 {
+  appearance: button;
+  background-color: #fff;
+  background-image: none;
+  border: 1px solid #000;
+  border-radius: 4px;
+  box-shadow: #000 4px 4px 0 0,#000 4px 4px 0 1px;
+  box-sizing: border-box;
+  color: #000;
+  cursor: pointer;
+  display: inline-block;
+  font-family: ITCAvantGardeStd-Bk,Arial,sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 10px 5px 10px 10px;
+  overflow: visible;
+  padding: 12px 40px;
+  text-align: center;
+  text-transform: none;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.edu {
+  background: rgba(40, 40, 40, 0.92);
+  border-radius: 16px;
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.18);
+  padding: 18px 24px 12px 24px;
+  margin: 18px 0;
+}
+
+.button-50:focus {
+  text-decoration: none;
+}
+
+.button-50:hover {
+  text-decoration: none;
+  transform: scale(1.07) translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15), #000 4px 4px 0 0, #000 4px 4px 0 1px;
+  transition: transform 0.2s cubic-bezier(.4,2,.6,1), box-shadow 0.2s cubic-bezier(.4,2,.6,1);
+}
+
+.button-50:active {
+  box-shadow: #fff 2px 2px 0 0, #000 2px 2px 0 1px;
+  outline: 0;
+}
+
+.button-50:not([disabled]):active {
+  box-shadow: rgba(0, 0, 0, .125) 0 3px 5px inset;
+  transform: translate(2px, 2px);
+}
+
+@media (min-width: 768px) {
+  .button-50 {
+    padding: 12px 50px;
+  }
+}
+.p1{
+      font-family: "Bitcount Prop Single", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 550;
+  font-style: normal;
+  font-size: 25px;
+  color: white;
+}
+.edu{
+    padding: 15px;
+}
+
+.edu-modal-blur {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(30, 30, 30, 0.45);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu-modal-box {
+  background: #232526;
+  color: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  padding: 32px 28px 24px 28px;
+  min-width: 260px;
+  max-width: 90vw;
+  text-align: center;
+  position: relative;
+}
+
+.edu-modal-box h2 {
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+}
+.edu-modal-box p {
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+.edu-modal-close {
+  margin-top: 18px;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #ff4b2b;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.edu-modal-close:hover {
+  background: #d13a1a;
+}
+}
